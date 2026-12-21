@@ -115,7 +115,9 @@ python -m pytest tests -q
 - Archive rain is model grid-cell output, not a rain-gauge measurement.
 - Carbon uses Ember 2024 annual grid averages and a fixed-line energy proxy of 0.06 kWh/GB, range 0.02-0.20 kWh/GB. Satellite solar generation, launch, and embodied carbon are excluded.
 - ML is tested against strong physics baselines. Its value is expected to grow with live operator, load, outage, link-quality, and delivered-throughput data.
-  
+
+## Disclaimer
+
 Starlink and OneWeb are trademarks of their respective owners. This independent research project is not affiliated with or endorsed by SpaceX or Eutelsat OneWeb.
 
 
