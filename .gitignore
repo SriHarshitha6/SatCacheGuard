@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Generated run data. Keep paper data separately with
+# DATA_PROVENANCE.md; do not commit large CSV/TLE files.
+data/
+*.csv
+satellites*.txt
+tle_info.txt
+
+# Local tools and secrets
+.streamlit/secrets.toml
+.env
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini

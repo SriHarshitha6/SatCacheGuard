@@ -1,0 +1,8 @@
+# SatCacheGuard v2 runtime libraries.
+# Minimum versions only; record exact versions in
+# DATA_PROVENANCE.md for a paper run.
+numpy>=1.26
+pandas>=2.1
+requests>=2.31
+skyfield>=1.49
+streamlit>=1.37
